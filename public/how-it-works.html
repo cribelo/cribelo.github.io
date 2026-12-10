@@ -216,6 +216,8 @@ figcaption { padding-top: 14px; border-top: 1px solid var(--line); }
 footer { max-width: 760px; margin: 0 auto; padding: 28px 0 44px; color: var(--muted); font-size: 14px; }
 footer p { margin-bottom: 6px; max-width: 48em; }
 footer strong { color: var(--body); font-weight: 500; }
+footer .by { display: flex; align-items: center; gap: 12px; margin-top: 18px; color: var(--body); font-size: 15px; }
+footer .by img { flex: none; border-radius: 50%; }
 
 @media (max-width: 480px) {
   .wrap { width: calc(100% - 36px); }
@@ -760,7 +762,8 @@ footer strong { color: var(--body); font-weight: 500; }
 
   <footer>
     <p><strong>The parsers</strong>, the complexity model and the dependency graph come from <a href="https://github.com/ast-metrics/ast-metrics">AST Metrics</a>. <strong>Move matching</strong> follows RefDiff (Silva and Valente, 2017); <strong>the reading order</strong> follows Baum, Schneider and Bacchelli (2017).</p>
-    <p>MIT license. Made by Jean-François Lépine, author of <a href="https://github.com/ast-metrics/ast-metrics">AST Metrics</a>. <em>Cribellum</em> is Latin for a small sieve.</p>
+    <p class="by"><img src="assets/author.webp" width="44" height="44" alt=""><span>Made by <a href="https://blog.lepine.pro">Jean-François Lépine</a>, author of <a href="https://github.com/phpmetrics/PhpMetrics">PhpMetrics</a> and <a href="https://github.com/ast-metrics/ast-metrics">AST Metrics</a>.</span></p>
+    <p>MIT license. <em>Cribellum</em> is Latin for a small sieve.</p>
   </footer>
 </div>
 <script>
